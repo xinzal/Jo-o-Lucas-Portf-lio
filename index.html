@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>João Lucas Nazar Franco — Currículo</title>
+  <style>
+    :root{--accent:#0b74da;--muted:#65738a;--card:#ffffff;--bg:#f4f6f8}
+    html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial}
+    body{background:var(--bg);color:#142434;line-height:1.5;overflow-x:hidden}
+    .container{max-width:1080px;margin:32px auto;padding:24px;animation:fadeIn 1.2s ease}
+    .card{background:var(--card);border-radius:12px;box-shadow:0 6px 20px rgba(20,36,52,0.08);padding:18px;transition:transform 0.3s ease, box-shadow 0.3s ease}
+    .card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(20,36,52,0.15)}
+
+    /* banner */
+    .banner {
+      width: 100%;
+      height: 200px;
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+      animation: fadeIn 1.2s ease;
+    }
+    .banner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* animações */
+    @keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes fadeInLeft{from{opacity:0;transform:translateX(-30px)}to{opacity:1;transform:translateX(0)}}
+    @keyframes fadeInRight{from{opacity:0;transform:translateX(30px)}to{opacity:1;transform:translateX(0)}}
+
+    /* header */
+    .header{display:flex;gap:18px;align-items:center;animation:fadeInLeft 1.2s ease}
+    .avatar{flex:0 0 120px;height:120px;border-radius:12px;overflow:hidden}
+    .avatar img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+    .meta{flex:1}
+    .meta h1{margin:0;font-size:22px}
+    .meta p{margin:6px 0;color:var(--muted)}
+    .contacts{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+    .chip{background:#eef6ff;border-radius:999px;padding:8px 12px;font-size:14px;color:var(--accent);text-decoration:none;transition:background 0.3s ease}
+    .chip:hover{background:#d7eaff}
+
+    /* grid */
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px;margin-top:18px}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}}
+
+    /* seção sobre */
+    .about{padding:14px}
+
+    /* experiências */
+    .experiences{display:flex;flex-direction:column;gap:12px}
+    .exp-item{border:1px solid #e6eef8;border-radius:10px;padding:12px;background:#fff;animation:fadeIn 0.8s ease}
+    .exp-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .exp-title{font-weight:600}
+    .btn{background:var(--accent);color:white;padding:8px 12px;border-radius:8px;border:none;cursor:pointer;transition:background 0.3s ease}
+    .btn:hover{background:#095ab3}
+    .exp-body{margin-top:10px;display:none;color:#22384a;animation:fadeIn 0.5s ease}
+
+    /* lateral */
+    .side-section{display:flex;flex-direction:column;gap:12px}
+    .side-section h3{margin:0 0 6px 0}
+    .pill{display:inline-block;background:#f1f6fb;padding:6px 10px;border-radius:999px;color:#0b2b4a;font-size:13px;transition:background 0.3s ease}
+    .pill:hover{background:#dcefff}
+
+    .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}
+    .gallery img{width:100%;border-radius:10px;object-fit:cover;height:100px;box-shadow:0 3px 8px rgba(0,0,0,0.15);transition:transform 0.3s ease}
+    .gallery img:hover{transform:scale(1.05)}
+
+    iframe{width:100%;border-radius:10px;box-shadow:0 3px 8px rgba(0,0,0,0.15);margin-top:10px}
+
+    .video-desc{font-weight:bold;color:var(--accent);margin-top:10px;font-size:15px;line-height:1.4}
+
+    footer{margin-top:22px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* util */
+    .small{font-size:13px;color:var(--muted)}
+    a.link{color:var(--accent);text-decoration:none}
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Banner -->
+    <div class="banner">
+      <img src="https://media.licdn.com/dms/image/v2/D4D16AQFDUmv8cH7HPg/profile-displaybackgroundimage-shrink_350_1400/B4DZjmgGFeHwAY-/0/1756213831102?e=1762387200&v=beta&t=Zmnsbg9SqgF56B0RGH1JqZycluWXHr0mv3_xw2mbnVA" alt="Banner profissional João Lucas Nazar Franco">
+    </div>
+
+    <!-- Cabeçalho -->
+    <div class="card header">
+      <div class="avatar">
+        <img src="https://media.licdn.com/dms/image/v2/D4D03AQG_gFziMq6upw/profile-displayphoto-shrink_200_200/B4DZWqd9TbG8AY-/0/1742321736101?e=1762387200&v=beta&t=DU7e4u0yFdfv1SAu3LDDRIEYl1xc6UKOA1Qk0du9xDM" alt="Foto de perfil João Lucas" />
+      </div>
+      <div class="meta">
+        <h1>João Lucas Nazar Franco</h1>
+        <p class="small">Curitiba, Paraná • CEP 81150-140</p>
+        <div class="contacts">
+          <a class="chip" href="mailto:juaoluck397@gmail.com">juaoluck397@gmail.com</a>
+          <a class="chip" href="tel:+55419997074488">+55 41 99970-74488</a>
+          <a class="chip link" href="https://www.linkedin.com/in/joao-lucas-nazar/" target="_blank" rel="noopener">LinkedIn</a>
+          <span class="chip small">Idade: <strong id="idade">18 anos</strong></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Resto do conteúdo -->
+    <div class="grid">
+      <div>
+        <div class="card about">
+          <h2>Sobre mim</h2>
+          <p style="margin-top:8px">Sou um profissional em início de carreira, com experiência como Jovem Aprendiz em áreas administrativas, logística e saúde ocupacional. Já atuei em diferentes setores, sempre me esforçando para dar o meu melhor. Tenho facilidade com Excel, organização de processos e rotinas administrativas. Busco aprender continuamente e, no futuro, conquistar uma posição de liderança.</p>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h2>Experiência profissional</h2>
+          <div class="experiences" id="experiences">
+            <!-- Experiências (mantidas iguais) -->
+            <div class="exp-item">
+              <div class="exp-head">
+                <div>
+                  <div class="exp-title">SKELT BEAURY BRANDS — Jovem Aprendiz (Supply Chain)</div>
+                  <div class="small">08/2025 — Atual</div>
+                </div>
+                <button class="btn" data-target="exp1">Ver descrição</button>
+              </div>
+              <div class="exp-body" id="exp1">
+                <p>Atividades: Controle de planilhas de transporte e notas fiscais (venda, remessa e cobertura); emissão de notas fiscais de cobertura via sistema <strong>KORP</strong>; comunicação com fábricas por e-mail (Gmail); organização e acompanhamento de processos fiscais e logísticos relacionados a operações de cobertura.</p>
+              </div>
+            </div>
+
+            <div class="exp-item">
+              <div class="exp-head">
+                <div>
+                  <div class="exp-title">Hospital São Marcelino Champagnat — Jovem Aprendiz (Grupo Marista - SESMT)</div>
+                  <div class="small">05/2025 — Atual</div>
+                </div>
+                <button class="btn" data-target="exp2">Ver descrição</button>
+              </div>
+              <div class="exp-body" id="exp2">
+                <p>Atividades: Atendimento a colaboradores para verificação de carteiras de vacinação; cadastro biométrico; organização e controle de documentos; agendamento de consultas pelo <strong>SOC PLUG</strong>; comunicação via WhatsApp; envio e arquivamento de documentos na plataforma <strong>GIGA BOX</strong>.</p>
+              </div>
+            </div>
+
+            <div class="exp-item">
+              <div class="exp-head">
+                <div>
+                  <div class="exp-title">DBM — Jovem Aprendiz (LIGGA)</div>
+                  <div class="small">12/2024 — 07/2025</div>
+                </div>
+                <button class="btn" data-target="exp3">Ver descrição</button>
+              </div>
+              <div class="exp-body" id="exp3">
+                <p>Atividades: Entrega e organização de documentos; controle e atualização de planilhas; atendimento de recepção; envio e recepção de e-mails corporativos (<strong>Zimbra</strong>); apoio em atividades operacionais e administrativas.</p>
+              </div>
+            </div>
+
+            <div class="exp-item">
+              <div class="exp-head">
+                <div>
+                  <div class="exp-title">Novo Tempo Store — Temporário (Associação Sul Paranaense Adventista)</div>
+                  <div class="small">12/2023 — 06/2024</div>
+                </div>
+                <button class="btn" data-target="exp4">Ver descrição</button>
+              </div>
+              <div class="exp-body" id="exp4">
+                <p>Atividades: Faturamento de produtos e emissão de notas fiscais; atendimento na recepção; organização de estoque; preparo e retirada de pedidos; controle de produtos a granel.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h2>Formação</h2>
+          <p class="small" style="margin:6px 0">PUCPR — Análise e Desenvolvimento de Sistemas (em andamento, 08/2025 — 12/2027)</p>
+          <p class="small" style="margin:6px 0">Gran Faculdade — Psicologia (incompleto, 03/2025 — 07/2025)</p>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h2>Conquistas</h2>
+          <p class="small" style="margin:6px 0">Honra ao Mérito — certificado por desempenho acadêmico (notas acima de 80).</p>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card side-section">
+          <div>
+            <h3>Competências</h3>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">
+              <span class="pill">Excel / Planilhas</span>
+              <span class="pill">Organização</span>
+              <span class="pill">Comunicação</span>
+              <span class="pill">Atendimento</span>
+              <span class="pill">Processos logísticos</span>
+            </div>
+          </div>
+
+          <div>
+            <h3>Idiomas</h3>
+            <p class="small" style="margin:6px 0">Inglês — Básico</p>
+            <p class="small" style="margin:6px 0">Francês — Básico</p>
+          </div>
+
+          <div>
+            <h3>Sistemas utilizados</h3>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">
+              <span class="pill" title="Sistema de gestão logística e emissão de notas fiscais">KORP</span>
+              <span class="pill" title="Sistema para agendamento e controle de consultas e vacinação">SOC PLUG</span>
+              <span class="pill" title="Plataforma de armazenamento e compartilhamento de documentos">GIGA BOX</span>
+              <span class="pill" title="Cliente de email corporativo">Zimbra</span>
+              <span class="pill" title="Email do Google">Gmail</span>
+            </div>
+          </div>
+
+          <div>
+            <h3>Hobbies & Vídeos</h3>
+            <div style="display:flex;flex-direction:column;gap:12px;">
+              <iframe src="https://www.youtube.com/embed/6JybeJc8bTo" allowfullscreen></iframe>
+              <iframe src="https://www.youtube.com/embed/uAGhyuuaIng" allowfullscreen></iframe>
+              <iframe src="https://www.youtube.com/embed/6JybeJc8bTo" allowfullscreen></iframe>
+            </div>
+            <p class="video-desc">
+              Um dos meus hobbies é <strong>gravar vídeos com estéticas filosóficas</strong>.
+              Além disso, estou aprendendo <strong>Língua de Sinais</strong> (nível básico até o momento).
+            </p>
+          </div>
+
+          <div>
+            <h3>Contatos rápidos</h3>
+            <p class="small" style="margin:6px 0">Email: <a class="link" href="mailto:juaoluck397@gmail.com">juaoluck397@gmail.com</a></p>
+            <p class="small">Telefone: <a class="link" href="tel:+55419997074488">+55 41 99970-74488</a></p>
+          </div>
+
+          <div>
+            <h3>Perfil</h3>
+            <p class="small">LinkedIn: <a class="link" href="https://www.linkedin.com/in/joao-lucas-nazar/" target="_blank" rel="noopener">/in/joao-lucas-nazar</a></p>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer><strong>Site desenvolvido por João Lucas Nazar Franco</strong> — todos os direitos reservados.</footer>
+  </div>
+
+  <script>
+    document.querySelectorAll('.btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = document.getElementById(btn.dataset.target);
+        if(!target) return;
+        target.style.display = (target.style.display === 'block') ? 'none' : 'block';
+        btn.textContent = target.style.display === 'block' ? 'Ocultar descrição' : 'Ver descrição';
+      });
+    });
+  </script>
+</body>
+</html>
